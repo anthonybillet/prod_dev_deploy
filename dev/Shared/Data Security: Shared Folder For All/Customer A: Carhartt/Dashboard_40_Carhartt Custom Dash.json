@@ -14,9 +14,6 @@
   "background_color": null,
   "created_at": "2024-06-28 13:18:49 +0000",
   "crossfilter_enabled": false,
-  "dashboard_filters": [
-
-  ],
   "deleted_at": null,
   "deleter_id": null,
   "edit_uri": null,
@@ -87,6 +84,22 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
+      "filter_id": null,
+      "refresh_interval": null,
+      "refresh_interval_to_i": null,
+      "result_maker_id": "964",
+      "subtitle_text": null,
+      "title": "Top Brands",
+      "title_hidden": false,
+      "title_text": null,
+      "type": "vis",
+      "alert_count": 0,
+      "rich_content_json": null,
+      "title_text_as_html": null,
+      "subtitle_text_as_html": null,
+      "extension_id": null,
+      "aria_description": null,
+      "group_id": null,
       "query": {
         "view": "order_items",
         "fields": [
@@ -242,31 +255,27 @@
           "use_custom_fields": true
         }
       },
-      "filter_id": null,
-      "refresh_interval": null,
-      "refresh_interval_to_i": null,
-      "result_maker_id": "964",
-      "subtitle_text": null,
-      "title": "Top Brands",
-      "title_hidden": false,
-      "title_text": null,
-      "type": "vis",
-      "alert_count": 0,
-      "rich_content_json": null,
-      "title_text_as_html": null,
-      "subtitle_text_as_html": null,
-      "extension_id": null,
-      "aria_description": null,
       "query_id": "GtphgjP4DpCGmRTQhbxsXYvyxDjXX8wq",
       "result_maker": {
         "id": "964",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "external_data_model",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+
+            ]
+          }
+        ],
         "sorts": [
           "order_items.total_sale_price desc 0"
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "GtphgjP4DpCGmRTQhbxsXYvyxDjXX8wq",
         "query": {
           "view": "order_items",
           "fields": [
@@ -485,20 +494,13 @@
           "defaults_version": 1,
           "series_types": {
           }
-        },
-        "filterables": [
-          {
-            "model": "external_data_model",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-
-            ]
-          }
-        ],
-        "query_id": "GtphgjP4DpCGmRTQhbxsXYvyxDjXX8wq"
+        }
       },
       "certification_metadata": null,
+      "image_id": null,
+      "images": [
+
+      ],
       "can": {
         "can_clear_cache": true,
         "create": true,
@@ -531,6 +533,22 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
+      "filter_id": null,
+      "refresh_interval": null,
+      "refresh_interval_to_i": null,
+      "result_maker_id": "967",
+      "subtitle_text": null,
+      "title": "Order Detail Table",
+      "title_hidden": false,
+      "title_text": null,
+      "type": "vis",
+      "alert_count": 0,
+      "rich_content_json": null,
+      "title_text_as_html": null,
+      "subtitle_text_as_html": null,
+      "extension_id": null,
+      "aria_description": null,
+      "group_id": null,
       "query": {
         "view": "order_items",
         "fields": [
@@ -624,31 +642,27 @@
           "use_custom_fields": true
         }
       },
-      "filter_id": null,
-      "refresh_interval": null,
-      "refresh_interval_to_i": null,
-      "result_maker_id": "967",
-      "subtitle_text": null,
-      "title": "Order Detail Table",
-      "title_hidden": false,
-      "title_text": null,
-      "type": "vis",
-      "alert_count": 0,
-      "rich_content_json": null,
-      "title_text_as_html": null,
-      "subtitle_text_as_html": null,
-      "extension_id": null,
-      "aria_description": null,
       "query_id": "tr8fH7mVXyvwnfXs8cMS6pjRsYSSHRRS",
       "result_maker": {
         "id": "967",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": "[]",
+        "filterables": [
+          {
+            "model": "external_data_model",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+
+            ]
+          }
+        ],
         "sorts": [
           "order_items.created_date desc"
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "tr8fH7mVXyvwnfXs8cMS6pjRsYSSHRRS",
         "query": {
           "view": "order_items",
           "fields": [
@@ -770,20 +784,13 @@
           "defaults_version": 1,
           "series_types": {
           }
-        },
-        "filterables": [
-          {
-            "model": "external_data_model",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-
-            ]
-          }
-        ],
-        "query_id": "tr8fH7mVXyvwnfXs8cMS6pjRsYSSHRRS"
+        }
       },
       "certification_metadata": null,
+      "image_id": null,
+      "images": [
+
+      ],
       "can": {
         "can_clear_cache": true,
         "create": true,
@@ -802,6 +809,9 @@
       ]
     }
   ],
+  "dashboard_filters": [
+
+  ],
   "dashboard_layouts": [
     {
       "id": "40",
@@ -812,23 +822,28 @@
       "width": null,
       "deleted": false,
       "dashboard_title": "Carhartt Custom Dash",
+      "label": null,
+      "description": null,
+      "order": -1,
+      "lookml_link_id": "",
       "dashboard_layout_components": [
         {
           "id": "339",
           "dashboard_layout_id": "40",
           "dashboard_element_id": "339",
-          "row": 0,
-          "column": 0,
           "width": 18,
           "height": 4,
           "deleted": false,
           "element_title": "Top Brands",
           "element_title_hidden": false,
           "vis_type": "looker_grid",
-          "granular_row": null,
-          "granular_column": null,
           "granular_width": null,
           "granular_height": null,
+          "row": 0,
+          "column": 0,
+          "granular_row": null,
+          "granular_column": null,
+          "group_id": null,
           "can": {
             "create": true,
             "destroy": true,
@@ -841,18 +856,19 @@
           "id": "513",
           "dashboard_layout_id": "40",
           "dashboard_element_id": "513",
-          "row": 4,
-          "column": 0,
           "width": 24,
           "height": 6,
           "deleted": false,
           "element_title": "Order Detail Table",
           "element_title_hidden": false,
           "vis_type": "looker_grid",
-          "granular_row": null,
-          "granular_column": null,
           "granular_width": null,
           "granular_height": null,
+          "row": 4,
+          "column": 0,
+          "granular_row": null,
+          "granular_column": null,
+          "group_id": null,
           "can": {
             "create": true,
             "destroy": true,
@@ -862,10 +878,6 @@
           }
         }
       ],
-      "label": null,
-      "description": null,
-      "order": -1,
-      "lookml_link_id": "",
       "can": {
         "create": true,
         "destroy": true,
@@ -876,7 +888,7 @@
     }
   ],
   "deleted": false,
-  "last_viewed_at": "2025-06-19 19:06:42 +0000",
+  "last_viewed_at": null,
   "last_updater_name": "Anthony Billet (Admin)",
   "user_name": "Anthony Billet (Admin)",
   "appearance": null,
@@ -884,20 +896,22 @@
   "is_owner_disabled": false,
   "theme_name": null,
   "layout_granularity": null,
+  "preserve_desktop_layout": false,
   "tile_filter_information": "",
+  "style": null,
   "download_settings": null,
   "unused_content_schedule": null,
   "can": {
     "certify": true,
     "copy": true,
-    "index": true,
-    "show": true,
     "create": true,
     "destroy": true,
     "move": true,
     "recover": true,
     "update": true,
     "download": true,
+    "index": true,
+    "show": true,
     "render": true,
     "run": true,
     "schedule": true,

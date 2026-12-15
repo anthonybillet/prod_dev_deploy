@@ -14,216 +14,6 @@
   "background_color": null,
   "created_at": "2026-01-19 16:47:58 +0000",
   "crossfilter_enabled": true,
-  "dashboard_filters": [
-    {
-      "id": "154",
-      "dashboard_id": "76",
-      "name": "Created Date",
-      "title": "Created Date",
-      "type": "field_filter",
-      "explore": "order_items",
-      "dimension": "order_items.created_date",
-      "row": 0,
-      "allow_multiple_values": true,
-      "required": false,
-      "ui_config": {
-        "display": "inline",
-        "type": "relative_timeframes",
-        "options": [
-
-        ]
-      },
-      "model": "external_data_model",
-      "listens_to_filters": [
-
-      ],
-      "default_value": "365 day",
-      "field": {
-        "align": "left",
-        "available_custom_timeframes": null,
-        "can_filter": true,
-        "category": "dimension",
-        "default_filter_value": null,
-        "description": "Date and time the item was added to the order",
-        "enumerations": null,
-        "field_group_label": "Created Date",
-        "fill_style": "range",
-        "fiscal_month_offset": 0,
-        "has_allowed_values": false,
-        "hidden": false,
-        "is_filter": false,
-        "is_numeric": false,
-        "label": "Order Items Created Date",
-        "label_from_parameter": null,
-        "label_short": "Created Date",
-        "map_layer": null,
-        "name": "order_items.created_date",
-        "strict_value_format": false,
-        "requires_refresh_on_sort": false,
-        "sortable": true,
-        "suggestions": null,
-        "synonyms": [
-
-        ],
-        "tags": [
-
-        ],
-        "type": "date_date",
-        "user_attribute_filter_types": [
-          "datetime",
-          "advanced_filter_datetime"
-        ],
-        "value_format": null,
-        "value_format_name": null,
-        "view": "order_items",
-        "view_label": "Order Items",
-        "dynamic": false,
-        "week_start_day": "monday",
-        "original_view": "order_items",
-        "datatype": "TIMESTAMP",
-        "convert_tz": true,
-        "dimension_group": "order_items.created",
-        "error": null,
-        "field_group_variant": "Date",
-        "measure": false,
-        "parameter": false,
-        "primary_key": false,
-        "project_name": "multi_instance",
-        "scope": "order_items",
-        "suggest_dimension": "order_items.created_date",
-        "suggest_explore": "order_items",
-        "suggestable": false,
-        "liquid_expression": null,
-        "lookml_expression": null,
-        "is_fiscal": false,
-        "is_timeframe": true,
-        "can_time_filter": false,
-        "time_interval": {
-          "name": "day",
-          "count": 1
-        },
-        "lookml_link": "/projects/multi_instance/files/views%2Forder_items.view.lkml?line=11",
-        "period_over_period_params": null,
-        "permanent": null,
-        "source_file": "views/order_items.view.lkml",
-        "source_file_path": "multi_instance/views/order_items.view.lkml",
-        "sql": "${TABLE}.created_at ",
-        "sql_case": null,
-        "filters": null,
-        "times_used": 0
-      },
-      "can": {
-        "create": true,
-        "destroy": true,
-        "update": true,
-        "find_and_replace": true,
-        "show_errors": true,
-        "index": true,
-        "show": true
-      }
-    },
-    {
-      "id": "155",
-      "dashboard_id": "76",
-      "name": "Brand",
-      "title": "Brand",
-      "type": "field_filter",
-      "explore": "order_items",
-      "dimension": "products.brand",
-      "row": 1,
-      "allow_multiple_values": true,
-      "required": false,
-      "ui_config": {
-        "display": "inline",
-        "type": "dropdown_menu"
-      },
-      "model": "external_data_model",
-      "listens_to_filters": [
-
-      ],
-      "default_value": "",
-      "field": {
-        "align": "left",
-        "available_custom_timeframes": null,
-        "can_filter": true,
-        "category": "dimension",
-        "default_filter_value": null,
-        "description": "",
-        "enumerations": null,
-        "field_group_label": null,
-        "fill_style": null,
-        "fiscal_month_offset": 0,
-        "has_allowed_values": false,
-        "hidden": false,
-        "is_filter": false,
-        "is_numeric": false,
-        "label": "Products Brand",
-        "label_from_parameter": null,
-        "label_short": "Brand",
-        "map_layer": null,
-        "name": "products.brand",
-        "strict_value_format": false,
-        "requires_refresh_on_sort": false,
-        "sortable": true,
-        "suggestions": null,
-        "synonyms": [
-
-        ],
-        "tags": [
-
-        ],
-        "type": "string",
-        "user_attribute_filter_types": [
-          "string",
-          "advanced_filter_string"
-        ],
-        "value_format": null,
-        "value_format_name": null,
-        "view": "products",
-        "view_label": "Products",
-        "dynamic": false,
-        "week_start_day": "monday",
-        "original_view": "products",
-        "datatype": "TIMESTAMP",
-        "convert_tz": true,
-        "dimension_group": null,
-        "error": null,
-        "field_group_variant": "Brand",
-        "measure": false,
-        "parameter": false,
-        "primary_key": false,
-        "project_name": "multi_instance",
-        "scope": "products",
-        "suggest_dimension": "products.brand",
-        "suggest_explore": "order_items",
-        "suggestable": true,
-        "liquid_expression": null,
-        "lookml_expression": null,
-        "is_fiscal": false,
-        "is_timeframe": false,
-        "can_time_filter": false,
-        "time_interval": null,
-        "lookml_link": "/projects/multi_instance/files/views%2Fproducts.view.lkml?line=10",
-        "period_over_period_params": null,
-        "permanent": null,
-        "source_file": "views/products.view.lkml",
-        "source_file_path": "multi_instance/views/products.view.lkml",
-        "sql": "TRIM(${TABLE}.brand ) ",
-        "sql_case": null,
-        "filters": null,
-        "times_used": 0
-      },
-      "can": {
-        "create": true,
-        "destroy": true,
-        "update": true,
-        "find_and_replace": true,
-        "show_errors": true,
-        "index": true,
-        "show": true
-      }
-    }
-  ],
   "deleted_at": null,
   "deleter_id": null,
   "edit_uri": null,
@@ -294,7 +84,6 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
-      "query": null,
       "filter_id": null,
       "refresh_interval": null,
       "refresh_interval_to_i": null,
@@ -310,16 +99,36 @@
       "subtitle_text_as_html": null,
       "extension_id": null,
       "aria_description": null,
+      "group_id": null,
+      "query": null,
       "query_id": null,
       "result_maker": {
         "id": "969",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "external_data_model",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+              {
+                "dashboard_filter_name": "Created Date",
+                "field": "order_items.created_date"
+              },
+              {
+                "dashboard_filter_name": "Brand",
+                "field": "products.brand"
+              }
+            ]
+          }
+        ],
         "sorts": [
           "order_items.created_date desc"
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "BWBWyK2b6HZJNYxsbYRWr7mywvP6xZRX",
         "query": {
           "view": "order_items",
           "fields": [
@@ -436,27 +245,13 @@
           "interpolation": "linear",
           "type": "looker_line",
           "defaults_version": 1
-        },
-        "filterables": [
-          {
-            "model": "external_data_model",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-              {
-                "dashboard_filter_name": "Created Date",
-                "field": "order_items.created_date"
-              },
-              {
-                "dashboard_filter_name": "Brand",
-                "field": "products.brand"
-              }
-            ]
-          }
-        ],
-        "query_id": "BWBWyK2b6HZJNYxsbYRWr7mywvP6xZRX"
+        }
       },
       "certification_metadata": null,
+      "image_id": null,
+      "images": [
+
+      ],
       "can": {
         "can_clear_cache": true,
         "create": true,
@@ -489,7 +284,6 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
-      "query": null,
       "filter_id": null,
       "refresh_interval": null,
       "refresh_interval_to_i": null,
@@ -505,16 +299,36 @@
       "subtitle_text_as_html": null,
       "extension_id": null,
       "aria_description": null,
+      "group_id": null,
+      "query": null,
       "query_id": null,
       "result_maker": {
         "id": "970",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "external_data_model",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+              {
+                "dashboard_filter_name": "Created Date",
+                "field": "order_items.created_date"
+              },
+              {
+                "dashboard_filter_name": "Brand",
+                "field": "products.brand"
+              }
+            ]
+          }
+        ],
         "sorts": [
           "order_items.total_sale_price desc"
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "fVcpNVrrCVpZPZDWDXGCtYBhQVShZS3f",
         "query": {
           "view": "order_items",
           "fields": [
@@ -649,27 +463,13 @@
           "totals_color": "#808080",
           "hidden_pivots": {
           }
-        },
-        "filterables": [
-          {
-            "model": "external_data_model",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-              {
-                "dashboard_filter_name": "Created Date",
-                "field": "order_items.created_date"
-              },
-              {
-                "dashboard_filter_name": "Brand",
-                "field": "products.brand"
-              }
-            ]
-          }
-        ],
-        "query_id": "fVcpNVrrCVpZPZDWDXGCtYBhQVShZS3f"
+        }
       },
       "certification_metadata": null,
+      "image_id": null,
+      "images": [
+
+      ],
       "can": {
         "can_clear_cache": true,
         "create": true,
@@ -702,7 +502,6 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
-      "query": null,
       "filter_id": null,
       "refresh_interval": null,
       "refresh_interval_to_i": null,
@@ -718,16 +517,36 @@
       "subtitle_text_as_html": null,
       "extension_id": null,
       "aria_description": null,
+      "group_id": null,
+      "query": null,
       "query_id": null,
       "result_maker": {
         "id": "975",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "external_data_model",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+              {
+                "dashboard_filter_name": "Created Date",
+                "field": "order_items.created_date"
+              },
+              {
+                "dashboard_filter_name": "Brand",
+                "field": "products.brand"
+              }
+            ]
+          }
+        ],
         "sorts": [
           "order_items.total_sale_price desc 0"
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "WYJhmtBpTHXgjxqHVdJsY4RJfFTYzJ8D",
         "query": {
           "view": "order_items",
           "fields": [
@@ -929,27 +748,13 @@
           "show_silhouette": false,
           "totals_color": "#808080",
           "defaults_version": 1
-        },
-        "filterables": [
-          {
-            "model": "external_data_model",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-              {
-                "dashboard_filter_name": "Created Date",
-                "field": "order_items.created_date"
-              },
-              {
-                "dashboard_filter_name": "Brand",
-                "field": "products.brand"
-              }
-            ]
-          }
-        ],
-        "query_id": "WYJhmtBpTHXgjxqHVdJsY4RJfFTYzJ8D"
+        }
       },
       "certification_metadata": null,
+      "image_id": null,
+      "images": [
+
+      ],
       "can": {
         "can_clear_cache": true,
         "create": true,
@@ -982,7 +787,6 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
-      "query": null,
       "filter_id": null,
       "refresh_interval": null,
       "refresh_interval_to_i": null,
@@ -998,16 +802,36 @@
       "subtitle_text_as_html": null,
       "extension_id": null,
       "aria_description": null,
+      "group_id": null,
+      "query": null,
       "query_id": null,
       "result_maker": {
         "id": "972",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "external_data_model",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+              {
+                "dashboard_filter_name": "Created Date",
+                "field": "order_items.created_date"
+              },
+              {
+                "dashboard_filter_name": "Brand",
+                "field": "products.brand"
+              }
+            ]
+          }
+        ],
         "sorts": [
           "order_items.total_sale_price desc"
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "jJTs6RBdp5wz82dtSmqWvx7NZqqJB7rM",
         "query": {
           "view": "order_items",
           "fields": [
@@ -1159,27 +983,13 @@
           "totals_color": "#808080",
           "hidden_pivots": {
           }
-        },
-        "filterables": [
-          {
-            "model": "external_data_model",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-              {
-                "dashboard_filter_name": "Created Date",
-                "field": "order_items.created_date"
-              },
-              {
-                "dashboard_filter_name": "Brand",
-                "field": "products.brand"
-              }
-            ]
-          }
-        ],
-        "query_id": "jJTs6RBdp5wz82dtSmqWvx7NZqqJB7rM"
+        }
       },
       "certification_metadata": null,
+      "image_id": null,
+      "images": [
+
+      ],
       "can": {
         "can_clear_cache": true,
         "create": true,
@@ -1212,6 +1022,22 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
+      "filter_id": null,
+      "refresh_interval": null,
+      "refresh_interval_to_i": null,
+      "result_maker_id": "1024",
+      "subtitle_text": null,
+      "title": "Top Users",
+      "title_hidden": false,
+      "title_text": null,
+      "type": "vis",
+      "alert_count": 0,
+      "rich_content_json": null,
+      "title_text_as_html": null,
+      "subtitle_text_as_html": null,
+      "extension_id": null,
+      "aria_description": null,
+      "group_id": null,
       "query": {
         "view": "order_items",
         "fields": [
@@ -1417,32 +1243,35 @@
           "use_custom_fields": true
         }
       },
-      "filter_id": null,
-      "refresh_interval": null,
-      "refresh_interval_to_i": null,
-      "result_maker_id": "1024",
-      "subtitle_text": null,
-      "title": "Top Users",
-      "title_hidden": false,
-      "title_text": null,
-      "type": "vis",
-      "alert_count": 0,
-      "rich_content_json": null,
-      "title_text_as_html": null,
-      "subtitle_text_as_html": null,
-      "extension_id": null,
-      "aria_description": null,
       "query_id": "cvRtmWDMWjkgC45K2TThQgZTZwhGwWhF",
       "result_maker": {
         "id": "1024",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": "[]",
+        "filterables": [
+          {
+            "model": "external_data_model",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+              {
+                "dashboard_filter_name": "Created Date",
+                "field": "order_items.created_date"
+              },
+              {
+                "dashboard_filter_name": "Brand",
+                "field": "products.brand"
+              }
+            ]
+          }
+        ],
         "sorts": [
           "order_items.order_count desc",
           "order_items.total_sale_price desc"
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "cvRtmWDMWjkgC45K2TThQgZTZwhGwWhF",
         "query": {
           "view": "order_items",
           "fields": [
@@ -1739,27 +1568,13 @@
           "show_silhouette": false,
           "totals_color": "#808080",
           "defaults_version": 1
-        },
-        "filterables": [
-          {
-            "model": "external_data_model",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-              {
-                "dashboard_filter_name": "Created Date",
-                "field": "order_items.created_date"
-              },
-              {
-                "dashboard_filter_name": "Brand",
-                "field": "products.brand"
-              }
-            ]
-          }
-        ],
-        "query_id": "cvRtmWDMWjkgC45K2TThQgZTZwhGwWhF"
+        }
       },
       "certification_metadata": null,
+      "image_id": null,
+      "images": [
+
+      ],
       "can": {
         "can_clear_cache": true,
         "create": true,
@@ -1792,7 +1607,6 @@
       "note_state": null,
       "note_text": null,
       "note_text_as_html": null,
-      "query": null,
       "filter_id": null,
       "refresh_interval": null,
       "refresh_interval_to_i": null,
@@ -1808,16 +1622,32 @@
       "subtitle_text_as_html": null,
       "extension_id": null,
       "aria_description": null,
+      "group_id": null,
+      "query": null,
       "query_id": null,
       "result_maker": {
         "id": "974",
+        "merge_result_id": null,
+        "sql_query_id": "",
         "dynamic_fields": null,
+        "filterables": [
+          {
+            "model": "external_data_model",
+            "view": "order_items",
+            "name": "",
+            "listen": [
+              {
+                "dashboard_filter_name": "Created Date",
+                "field": "order_items.created_date"
+              }
+            ]
+          }
+        ],
         "sorts": [
           "order_items.created_date desc"
         ],
-        "merge_result_id": null,
         "total": false,
-        "sql_query_id": "",
+        "query_id": "n4HvvdZfKxj8nMQrGxXk4nnX6JpyysKX",
         "query": {
           "view": "order_items",
           "fields": [
@@ -1934,23 +1764,13 @@
           },
           "truncate_column_names": false,
           "defaults_version": 1
-        },
-        "filterables": [
-          {
-            "model": "external_data_model",
-            "view": "order_items",
-            "name": "",
-            "listen": [
-              {
-                "dashboard_filter_name": "Created Date",
-                "field": "order_items.created_date"
-              }
-            ]
-          }
-        ],
-        "query_id": "n4HvvdZfKxj8nMQrGxXk4nnX6JpyysKX"
+        }
       },
       "certification_metadata": null,
+      "image_id": null,
+      "images": [
+
+      ],
       "can": {
         "can_clear_cache": true,
         "create": true,
@@ -1969,6 +1789,218 @@
       ]
     }
   ],
+  "dashboard_filters": [
+    {
+      "id": "154",
+      "dashboard_id": "76",
+      "name": "Created Date",
+      "title": "Created Date",
+      "type": "field_filter",
+      "explore": "order_items",
+      "dimension": "order_items.created_date",
+      "row": 0,
+      "allow_multiple_values": true,
+      "required": false,
+      "ui_config": {
+        "display": "inline",
+        "type": "relative_timeframes",
+        "options": [
+
+        ]
+      },
+      "model": "external_data_model",
+      "listens_to_filters": [
+
+      ],
+      "default_value": "365 day",
+      "field": {
+        "align": "left",
+        "available_custom_timeframes": null,
+        "can_filter": true,
+        "category": "dimension",
+        "default_filter_value": null,
+        "description": "Date and time the item was added to the order",
+        "enumerations": null,
+        "field_group_label": "Created Date",
+        "fill_style": "range",
+        "fiscal_month_offset": 0,
+        "has_allowed_values": false,
+        "hidden": false,
+        "is_filter": false,
+        "is_numeric": false,
+        "label": "Order Items Created Date",
+        "label_from_parameter": null,
+        "label_short": "Created Date",
+        "map_layer": null,
+        "name": "order_items.created_date",
+        "strict_value_format": false,
+        "requires_refresh_on_sort": false,
+        "sortable": true,
+        "suggestions": null,
+        "synonyms": [
+
+        ],
+        "tags": [
+
+        ],
+        "type": "date_date",
+        "user_attribute_filter_types": [
+          "datetime",
+          "advanced_filter_datetime"
+        ],
+        "value_format": null,
+        "value_format_name": null,
+        "view": "order_items",
+        "view_label": "Order Items",
+        "dynamic": false,
+        "week_start_day": "monday",
+        "original_view": "order_items",
+        "datatype": "TIMESTAMP",
+        "convert_tz": true,
+        "dimension_group": "order_items.created",
+        "error": null,
+        "field_group_variant": "Date",
+        "measure": false,
+        "parameter": false,
+        "primary_key": false,
+        "project_name": "multi_instance",
+        "scope": "order_items",
+        "suggest_dimension": "order_items.created_date",
+        "suggest_explore": "order_items",
+        "suggestable": false,
+        "liquid_expression": null,
+        "lookml_expression": null,
+        "is_fiscal": false,
+        "is_timeframe": true,
+        "can_time_filter": false,
+        "time_interval": {
+          "name": "day",
+          "count": 1
+        },
+        "lookml_link": "/projects/multi_instance/files/views%2Forder_items.view.lkml?line=11",
+        "period_over_period_params": null,
+        "permanent": null,
+        "source_file": "views/order_items.view.lkml",
+        "source_file_path": "multi_instance/views/order_items.view.lkml",
+        "sql": "${TABLE}.created_at ",
+        "sql_case": null,
+        "filters": null,
+        "times_used": 0
+      },
+      "vis_element_id": null,
+      "can": {
+        "create": true,
+        "destroy": true,
+        "update": true,
+        "find_and_replace": true,
+        "show_errors": true,
+        "index": true,
+        "show": true
+      }
+    },
+    {
+      "id": "155",
+      "dashboard_id": "76",
+      "name": "Brand",
+      "title": "Brand",
+      "type": "field_filter",
+      "explore": "order_items",
+      "dimension": "products.brand",
+      "row": 1,
+      "allow_multiple_values": true,
+      "required": false,
+      "ui_config": {
+        "display": "inline",
+        "type": "dropdown_menu"
+      },
+      "model": "external_data_model",
+      "listens_to_filters": [
+
+      ],
+      "default_value": "",
+      "field": {
+        "align": "left",
+        "available_custom_timeframes": null,
+        "can_filter": true,
+        "category": "dimension",
+        "default_filter_value": null,
+        "description": "",
+        "enumerations": null,
+        "field_group_label": null,
+        "fill_style": null,
+        "fiscal_month_offset": 0,
+        "has_allowed_values": false,
+        "hidden": false,
+        "is_filter": false,
+        "is_numeric": false,
+        "label": "Products Brand",
+        "label_from_parameter": null,
+        "label_short": "Brand",
+        "map_layer": null,
+        "name": "products.brand",
+        "strict_value_format": false,
+        "requires_refresh_on_sort": false,
+        "sortable": true,
+        "suggestions": null,
+        "synonyms": [
+
+        ],
+        "tags": [
+
+        ],
+        "type": "string",
+        "user_attribute_filter_types": [
+          "string",
+          "advanced_filter_string"
+        ],
+        "value_format": null,
+        "value_format_name": null,
+        "view": "products",
+        "view_label": "Products",
+        "dynamic": false,
+        "week_start_day": "monday",
+        "original_view": "products",
+        "datatype": "TIMESTAMP",
+        "convert_tz": true,
+        "dimension_group": null,
+        "error": null,
+        "field_group_variant": "Brand",
+        "measure": false,
+        "parameter": false,
+        "primary_key": false,
+        "project_name": "multi_instance",
+        "scope": "products",
+        "suggest_dimension": "products.brand",
+        "suggest_explore": "order_items",
+        "suggestable": true,
+        "liquid_expression": null,
+        "lookml_expression": null,
+        "is_fiscal": false,
+        "is_timeframe": false,
+        "can_time_filter": false,
+        "time_interval": null,
+        "lookml_link": "/projects/multi_instance/files/views%2Fproducts.view.lkml?line=10",
+        "period_over_period_params": null,
+        "permanent": null,
+        "source_file": "views/products.view.lkml",
+        "source_file_path": "multi_instance/views/products.view.lkml",
+        "sql": "TRIM(${TABLE}.brand ) ",
+        "sql_case": null,
+        "filters": null,
+        "times_used": 0
+      },
+      "vis_element_id": null,
+      "can": {
+        "create": true,
+        "destroy": true,
+        "update": true,
+        "find_and_replace": true,
+        "show_errors": true,
+        "index": true,
+        "show": true
+      }
+    }
+  ],
   "dashboard_layouts": [
     {
       "id": "76",
@@ -1979,23 +2011,28 @@
       "width": null,
       "deleted": false,
       "dashboard_title": "Data Security: Shared Template Dashboard",
+      "label": null,
+      "description": "",
+      "order": null,
+      "lookml_link_id": "external_data_model::data_security_shared_template_dashboard",
       "dashboard_layout_components": [
         {
           "id": "539",
           "dashboard_layout_id": "76",
           "dashboard_element_id": "539",
-          "row": 0,
-          "column": 8,
           "width": 16,
           "height": 7,
           "deleted": false,
           "element_title": "Daily Sales",
           "element_title_hidden": false,
           "vis_type": "looker_line",
-          "granular_row": null,
-          "granular_column": null,
           "granular_width": null,
           "granular_height": null,
+          "row": 0,
+          "column": 8,
+          "granular_row": null,
+          "granular_column": null,
+          "group_id": null,
           "can": {
             "create": true,
             "destroy": true,
@@ -2008,18 +2045,19 @@
           "id": "540",
           "dashboard_layout_id": "76",
           "dashboard_element_id": "540",
-          "row": 2,
-          "column": 0,
           "width": 8,
           "height": 5,
           "deleted": false,
           "element_title": "Sales by Category",
           "element_title_hidden": false,
           "vis_type": "looker_pie",
-          "granular_row": null,
-          "granular_column": null,
           "granular_width": null,
           "granular_height": null,
+          "row": 2,
+          "column": 0,
+          "granular_row": null,
+          "granular_column": null,
+          "group_id": null,
           "can": {
             "create": true,
             "destroy": true,
@@ -2032,18 +2070,19 @@
           "id": "541",
           "dashboard_layout_id": "76",
           "dashboard_element_id": "541",
-          "row": 7,
-          "column": 0,
           "width": 24,
           "height": 7,
           "deleted": false,
           "element_title": "Top Products",
           "element_title_hidden": false,
           "vis_type": "looker_grid",
-          "granular_row": null,
-          "granular_column": null,
           "granular_width": null,
           "granular_height": null,
+          "row": 7,
+          "column": 0,
+          "granular_row": null,
+          "granular_column": null,
+          "group_id": null,
           "can": {
             "create": true,
             "destroy": true,
@@ -2056,18 +2095,19 @@
           "id": "542",
           "dashboard_layout_id": "76",
           "dashboard_element_id": "542",
-          "row": 0,
-          "column": 0,
           "width": 8,
           "height": 2,
           "deleted": false,
           "element_title": "Total Sales",
           "element_title_hidden": false,
           "vis_type": "single_value",
-          "granular_row": null,
-          "granular_column": null,
           "granular_width": null,
           "granular_height": null,
+          "row": 0,
+          "column": 0,
+          "granular_row": null,
+          "granular_column": null,
+          "group_id": null,
           "can": {
             "create": true,
             "destroy": true,
@@ -2080,18 +2120,19 @@
           "id": "543",
           "dashboard_layout_id": "76",
           "dashboard_element_id": "543",
-          "row": 14,
-          "column": 0,
           "width": 24,
           "height": 7,
           "deleted": false,
           "element_title": "Top Users",
           "element_title_hidden": false,
           "vis_type": "looker_grid",
-          "granular_row": null,
-          "granular_column": null,
           "granular_width": null,
           "granular_height": null,
+          "row": 14,
+          "column": 0,
+          "granular_row": null,
+          "granular_column": null,
+          "group_id": null,
           "can": {
             "create": true,
             "destroy": true,
@@ -2104,18 +2145,19 @@
           "id": "544",
           "dashboard_layout_id": "76",
           "dashboard_element_id": "544",
-          "row": 21,
-          "column": 0,
           "width": 24,
           "height": 6,
           "deleted": false,
           "element_title": "Order Detail Table",
           "element_title_hidden": false,
           "vis_type": "looker_grid",
-          "granular_row": null,
-          "granular_column": null,
           "granular_width": null,
           "granular_height": null,
+          "row": 21,
+          "column": 0,
+          "granular_row": null,
+          "granular_column": null,
+          "group_id": null,
           "can": {
             "create": true,
             "destroy": true,
@@ -2125,10 +2167,6 @@
           }
         }
       ],
-      "label": null,
-      "description": "",
-      "order": null,
-      "lookml_link_id": "external_data_model::data_security_shared_template_dashboard",
       "can": {
         "create": true,
         "destroy": true,
@@ -2147,20 +2185,22 @@
   "is_owner_disabled": false,
   "theme_name": "",
   "layout_granularity": null,
+  "preserve_desktop_layout": false,
   "tile_filter_information": "",
+  "style": null,
   "download_settings": null,
   "unused_content_schedule": null,
   "can": {
     "certify": true,
     "copy": true,
-    "index": true,
-    "show": true,
     "create": true,
     "destroy": true,
     "move": true,
     "recover": true,
     "update": true,
     "download": true,
+    "index": true,
+    "show": true,
     "render": true,
     "run": true,
     "schedule": true,
