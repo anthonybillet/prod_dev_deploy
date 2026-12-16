@@ -22,8 +22,8 @@
   "filters_bar_collapsed": false,
   "filters_location_top": true,
   "last_accessed_at": "2026-08-18 19:21:36 +0000",
-  "updated_at": "2026-08-19 05:22:59 +0000",
-  "last_updater_id": "1",
+  "updated_at": "2026-12-15 19:22:21 +0000",
+  "last_updater_id": "12",
   "load_configuration": "cache_run",
   "lookml_link_id": "external_data_model::data_security_shared_template_dashboard",
   "show_filters_bar": null,
@@ -75,7 +75,7 @@
       "dashboard_id": "115",
       "dashboard_layout_id": null,
       "edit_uri": null,
-      "id": "1135",
+      "id": "1188",
       "look": null,
       "look_id": null,
       "lookml_link_id": "",
@@ -486,7 +486,7 @@
       "dashboard_id": "115",
       "dashboard_layout_id": null,
       "edit_uri": null,
-      "id": "1137",
+      "id": "1191",
       "look": null,
       "look_id": null,
       "lookml_link_id": "",
@@ -800,7 +800,7 @@
       "dashboard_id": "115",
       "dashboard_layout_id": null,
       "edit_uri": null,
-      "id": "1138",
+      "id": "1193",
       "look": null,
       "look_id": null,
       "lookml_link_id": "",
@@ -1247,7 +1247,7 @@
       "dashboard_id": "115",
       "dashboard_layout_id": null,
       "edit_uri": null,
-      "id": "1140",
+      "id": "1195",
       "look": null,
       "look_id": null,
       "lookml_link_id": "",
@@ -1586,7 +1586,7 @@
       "dashboard_id": "115",
       "dashboard_layout_id": null,
       "edit_uri": null,
-      "id": "1142",
+      "id": "1197",
       "look": null,
       "look_id": null,
       "lookml_link_id": "",
@@ -3924,7 +3924,7 @@
       "dashboard_id": "115",
       "dashboard_layout_id": null,
       "edit_uri": null,
-      "id": "1144",
+      "id": "1199",
       "look": null,
       "look_id": null,
       "lookml_link_id": "",
@@ -4206,7 +4206,7 @@
   ],
   "dashboard_filters": [
     {
-      "id": "310",
+      "id": "326",
       "dashboard_id": "115",
       "name": "Created Date",
       "title": "Created Date",
@@ -4314,7 +4314,7 @@
       }
     },
     {
-      "id": "312",
+      "id": "328",
       "dashboard_id": "115",
       "name": "Brand",
       "title": "Brand",
@@ -4432,9 +4432,9 @@
       "lookml_link_id": "",
       "dashboard_layout_components": [
         {
-          "id": "1135",
+          "id": "1261",
           "dashboard_layout_id": "117",
-          "dashboard_element_id": "1135",
+          "dashboard_element_id": "1188",
           "width": 16,
           "height": 7,
           "deleted": false,
@@ -4457,9 +4457,9 @@
           }
         },
         {
-          "id": "1137",
+          "id": "1264",
           "dashboard_layout_id": "117",
-          "dashboard_element_id": "1137",
+          "dashboard_element_id": "1191",
           "width": 8,
           "height": 5,
           "deleted": false,
@@ -4482,9 +4482,9 @@
           }
         },
         {
-          "id": "1138",
+          "id": "1266",
           "dashboard_layout_id": "117",
-          "dashboard_element_id": "1138",
+          "dashboard_element_id": "1193",
           "width": 24,
           "height": 7,
           "deleted": false,
@@ -4507,9 +4507,9 @@
           }
         },
         {
-          "id": "1140",
+          "id": "1268",
           "dashboard_layout_id": "117",
-          "dashboard_element_id": "1140",
+          "dashboard_element_id": "1195",
           "width": 8,
           "height": 2,
           "deleted": false,
@@ -4532,9 +4532,9 @@
           }
         },
         {
-          "id": "1142",
+          "id": "1270",
           "dashboard_layout_id": "117",
-          "dashboard_element_id": "1142",
+          "dashboard_element_id": "1197",
           "width": 24,
           "height": 7,
           "deleted": false,
@@ -4557,9 +4557,9 @@
           }
         },
         {
-          "id": "1144",
+          "id": "1272",
           "dashboard_layout_id": "117",
-          "dashboard_element_id": "1144",
+          "dashboard_element_id": "1199",
           "width": 24,
           "height": 6,
           "deleted": false,
@@ -4593,7 +4593,7 @@
   ],
   "deleted": false,
   "last_viewed_at": null,
-  "last_updater_name": "Anthony Billet (Admin)",
+  "last_updater_name": "API User",
   "user_name": "Anthony Billet (Admin)",
   "appearance": null,
   "usage_count": null,
