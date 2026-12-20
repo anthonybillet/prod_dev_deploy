@@ -22,7 +22,7 @@
   "filters_bar_collapsed": false,
   "filters_location_top": true,
   "last_accessed_at": "2026-08-18 19:21:36 +0000",
-  "updated_at": "2026-12-18 10:53:23 +0000",
+  "updated_at": "2026-12-19 10:24:31 +0000",
   "last_updater_id": "12",
   "load_configuration": "cache_run",
   "lookml_link_id": "external_data_model::data_security_shared_template_dashboard",
@@ -75,7 +75,7 @@
       "dashboard_id": "115",
       "dashboard_layout_id": null,
       "edit_uri": null,
-      "id": "1248",
+      "id": "1264",
       "look": null,
       "look_id": null,
       "lookml_link_id": "",
@@ -486,7 +486,7 @@
       "dashboard_id": "115",
       "dashboard_layout_id": null,
       "edit_uri": null,
-      "id": "1250",
+      "id": "1266",
       "look": null,
       "look_id": null,
       "lookml_link_id": "",
@@ -800,7 +800,7 @@
       "dashboard_id": "115",
       "dashboard_layout_id": null,
       "edit_uri": null,
-      "id": "1252",
+      "id": "1268",
       "look": null,
       "look_id": null,
       "lookml_link_id": "",
@@ -1247,7 +1247,7 @@
       "dashboard_id": "115",
       "dashboard_layout_id": null,
       "edit_uri": null,
-      "id": "1254",
+      "id": "1269",
       "look": null,
       "look_id": null,
       "lookml_link_id": "",
@@ -1586,7 +1586,7 @@
       "dashboard_id": "115",
       "dashboard_layout_id": null,
       "edit_uri": null,
-      "id": "1256",
+      "id": "1271",
       "look": null,
       "look_id": null,
       "lookml_link_id": "",
@@ -3924,7 +3924,7 @@
       "dashboard_id": "115",
       "dashboard_layout_id": null,
       "edit_uri": null,
-      "id": "1258",
+      "id": "1274",
       "look": null,
       "look_id": null,
       "lookml_link_id": "",
@@ -4206,7 +4206,7 @@
   ],
   "dashboard_filters": [
     {
-      "id": "350",
+      "id": "356",
       "dashboard_id": "115",
       "name": "Created Date",
       "title": "Created Date",
@@ -4314,7 +4314,7 @@
       }
     },
     {
-      "id": "352",
+      "id": "358",
       "dashboard_id": "115",
       "name": "Brand",
       "title": "Brand",
@@ -4432,9 +4432,9 @@
       "lookml_link_id": "",
       "dashboard_layout_components": [
         {
-          "id": "1321",
+          "id": "1337",
           "dashboard_layout_id": "117",
-          "dashboard_element_id": "1248",
+          "dashboard_element_id": "1264",
           "width": 16,
           "height": 7,
           "deleted": false,
@@ -4457,9 +4457,9 @@
           }
         },
         {
-          "id": "1323",
+          "id": "1339",
           "dashboard_layout_id": "117",
-          "dashboard_element_id": "1250",
+          "dashboard_element_id": "1266",
           "width": 8,
           "height": 5,
           "deleted": false,
@@ -4482,9 +4482,9 @@
           }
         },
         {
-          "id": "1325",
+          "id": "1341",
           "dashboard_layout_id": "117",
-          "dashboard_element_id": "1252",
+          "dashboard_element_id": "1268",
           "width": 24,
           "height": 7,
           "deleted": false,
@@ -4507,9 +4507,9 @@
           }
         },
         {
-          "id": "1327",
+          "id": "1342",
           "dashboard_layout_id": "117",
-          "dashboard_element_id": "1254",
+          "dashboard_element_id": "1269",
           "width": 8,
           "height": 2,
           "deleted": false,
@@ -4532,9 +4532,9 @@
           }
         },
         {
-          "id": "1329",
+          "id": "1344",
           "dashboard_layout_id": "117",
-          "dashboard_element_id": "1256",
+          "dashboard_element_id": "1271",
           "width": 24,
           "height": 7,
           "deleted": false,
@@ -4557,9 +4557,9 @@
           }
         },
         {
-          "id": "1331",
+          "id": "1347",
           "dashboard_layout_id": "117",
-          "dashboard_element_id": "1258",
+          "dashboard_element_id": "1274",
           "width": 24,
           "height": 6,
           "deleted": false,
