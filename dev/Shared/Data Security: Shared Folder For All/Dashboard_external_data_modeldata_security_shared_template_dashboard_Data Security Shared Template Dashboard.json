@@ -1716,7 +1716,7 @@
   ],
   "dashboard_layouts": [
     {
-      "id": "af26442a-47a9-4b99-9450-aba445bc7702",
+      "id": "f33c9305-25cf-4c73-96ac-f9d0097a2468",
       "dashboard_id": "external_data_model::data_security_shared_template_dashboard",
       "type": "newspaper",
       "active": true,
