@@ -22,7 +22,7 @@
   "filters_bar_collapsed": false,
   "filters_location_top": true,
   "last_accessed_at": "2026-01-28 22:51:03 +0000",
-  "updated_at": "2026-12-30 12:25:43 +0000",
+  "updated_at": "2026-12-31 12:48:18 +0000",
   "last_updater_id": "12",
   "load_configuration": "cache_run",
   "lookml_link_id": "external_data_model::data_security_shared_template_dashboard",
@@ -75,7 +75,7 @@
       "dashboard_id": "78",
       "dashboard_layout_id": null,
       "edit_uri": null,
-      "id": "1440",
+      "id": "1455",
       "look": null,
       "look_id": null,
       "lookml_link_id": "",
@@ -418,7 +418,7 @@
       "dashboard_id": "78",
       "dashboard_layout_id": null,
       "edit_uri": null,
-      "id": "1441",
+      "id": "1456",
       "look": null,
       "look_id": null,
       "lookml_link_id": "",
@@ -968,7 +968,7 @@
       "dashboard_id": "78",
       "dashboard_layout_id": null,
       "edit_uri": null,
-      "id": "1442",
+      "id": "1457",
       "look": null,
       "look_id": null,
       "lookml_link_id": "",
@@ -1420,7 +1420,7 @@
   ],
   "dashboard_filters": [
     {
-      "id": "426",
+      "id": "432",
       "dashboard_id": "78",
       "name": "Created Date",
       "title": "Created Date",
@@ -1528,7 +1528,7 @@
       }
     },
     {
-      "id": "427",
+      "id": "433",
       "dashboard_id": "78",
       "name": "Brand",
       "title": "Brand",
@@ -1646,9 +1646,9 @@
       "lookml_link_id": "",
       "dashboard_layout_components": [
         {
-          "id": "1513",
+          "id": "1528",
           "dashboard_layout_id": "78",
-          "dashboard_element_id": "1440",
+          "dashboard_element_id": "1455",
           "width": 16,
           "height": 7,
           "deleted": false,
@@ -1671,9 +1671,9 @@
           }
         },
         {
-          "id": "1514",
+          "id": "1529",
           "dashboard_layout_id": "78",
-          "dashboard_element_id": "1441",
+          "dashboard_element_id": "1456",
           "width": 8,
           "height": 7,
           "deleted": false,
@@ -1696,9 +1696,9 @@
           }
         },
         {
-          "id": "1515",
+          "id": "1530",
           "dashboard_layout_id": "78",
-          "dashboard_element_id": "1442",
+          "dashboard_element_id": "1457",
           "width": 24,
           "height": 7,
           "deleted": false,
